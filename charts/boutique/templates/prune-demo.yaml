@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prune-demo
+  namespace: boutique
+  labels:
+    app: prune-demo
+data:
+  purpose: "ArgoCD safe prune demonstration"
